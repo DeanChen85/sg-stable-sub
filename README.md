@@ -1,12 +1,8 @@
-# sg-stable-sub
+# sg-stable-sub — 每日测活的亚洲稳定订阅（SG + JP + KR）
 
-每天 09:00 (Asia/Shanghai) 由本机自动刷新：拉取 6 个免费订阅源 → 筛新加坡节点 → 3 轮 TCP 测活 → 仅保留 3/3 全通节点发布。
+每天 09:00 (Asia/Shanghai) 自动：拉取 7 个免费订阅源 → 筛 新加坡/日本/韩国 节点 → 3 轮 TCP 测活 → 仅保留 3/3 全通节点发布（当前 90 个：SG≈45 / JP≈31 / KR≈14）。
 
-## 订阅地址（base64，Clash / SSR+ 通用）
-- GitHub raw（即时生效）: https://raw.githubusercontent.com/DeanChen85/sg-stable-sub/main/sg_latest.b64
-- GitHub Pages: https://deanchen85.github.io/sg-stable-sub/sg_latest.b64
-- Cloudflare Pages（备用，摄取恢复后生效）: https://my-sub-proxy.pages.dev/sg_latest.b64
-
-## 文件
-- sg_latest.b64  稳定 SG 节点订阅（当前 7 个）
-- subscribe.txt / clash.yaml / nodes.txt / index.html  my-sub-proxy 站点原有文件镜像
+## 订阅地址（base64，Clash / SSR+ 通用，文件名沿用 sg_latest.b64 以保 URL 不变）
+- 主: https://raw.githubusercontent.com/DeanChen85/sg-stable-sub/main/sg_latest.b64
+- 备: https://deanchen85.github.io/sg-stable-sub/sg_latest.b64
+- CF: https://my-sub-proxy.pages.dev/sg_latest.b64 （CF Pages 摄取恢复后自动生效）
